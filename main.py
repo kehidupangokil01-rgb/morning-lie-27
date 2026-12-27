@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The lie told every morning, one sentence.
+"""The lie told every morning, in one sentence.
 
 Assumptions mapped: resting eyes is not sleeping, being dressed
 means being ready, tomorrow-me will fix it, the bus waits.
